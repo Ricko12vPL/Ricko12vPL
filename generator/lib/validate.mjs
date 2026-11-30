@@ -18,6 +18,7 @@ export const ALLOWED_REPOS = Object.freeze([
   'claude-code-skills',
   'amazing_maze',
   'neo-triage-hack',
+  'rag-eval-aiact',
 ])
 // Withdrawn X_Quant claims (honesty envelope): fail closed if they ever reappear.
 const BANNED = [/\bsharpe\b/i, /\bPBO\b/, /\bIBKR\b/i, /interactive brokers/i]
