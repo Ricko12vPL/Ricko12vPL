@@ -20,6 +20,7 @@ export const ALLOWED_REPOS = Object.freeze([
   'neo-triage-hack',
   'rag-eval-aiact',
   'slm-intent-lora',
+  'mm-hidden-value',
 ])
 // Withdrawn X_Quant claims (honesty envelope): fail closed if they ever reappear.
 const BANNED = [/\bsharpe\b/i, /\bPBO\b/, /\bIBKR\b/i, /interactive brokers/i]
